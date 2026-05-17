@@ -213,17 +213,7 @@
   }
 
   h1.hero-title em::after {
-    content: '';
-    position: absolute;
-    bottom: 8px;
-    left: 0;
-    right: 0;
-    height: 12px;
-    background: var(--accent-yellow);
-    z-index: -1;
-    transform: skewX(-8deg);
-    opacity: 0.85;
-    box-shadow: 0 0 20px rgba(255, 216, 77, 0.5);
+    display: none;
   }
 
   .hero-subtitle {
@@ -1318,8 +1308,8 @@
         Laissez votre email — pas de spam, juste une notification quand on ouvre les portes (et peut-être quelques scoops avant tout le monde).
       </p>
     </div>
-    <form class="nl-form" onsubmit="handleSubscribe(event)">
-      <input type="email" placeholder="votre@email.com" required id="emailInput" />
+    <form class="nl-form" action="https://formspree.io/f/gabistam@gmail.com" method="POST" onsubmit="handleSubscribe(event)">
+      <input type="email" name="email" placeholder="votre@email.com" required id="emailInput" />
       <button type="submit" id="subBtn">M'avertir</button>
     </form>
   </div>
